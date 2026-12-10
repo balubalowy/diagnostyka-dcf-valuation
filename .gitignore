@@ -1,0 +1,5 @@
+# OS and Office temp files
+.DS_Store
+Thumbs.db
+~$*.xlsx
+~$*.docx
